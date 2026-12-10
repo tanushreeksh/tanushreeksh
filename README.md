@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Tanushree Kshirsagar
 
-### Developer 
+### Backend Developer (Python)
 
 ---
 
