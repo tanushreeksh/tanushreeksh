@@ -2,6 +2,8 @@
 
 ### Python Developer
 
+- 🌱 I'm currently learning **Backend Engineering**
+
 - 📫 How to reach me **tanushreekshirsagar18@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
